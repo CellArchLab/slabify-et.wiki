@@ -1,4 +1,4 @@
-A quick way to obtain a denoised tomogram is to deconvolve it using the _ad hoc_ Wiener filter defined in the [Warp paper](https://doi.org/10.1038/s41592-019-0580-y). This filter is now implemented in several software packages, among which [IMOD](https://bio3d.colorado.edu/imod/) through the [mtffilter](https://bio3d.colorado.edu/imod/doc/man/mtffilter.html) command (since version 4.12.x).
+A quick way to obtain a denoised tomogram is to deconvolve it using the _ad hoc_ Wiener filter defined in the [Warp paper](https://doi.org/10.1038/s41592-019-0580-y). This filter is now implemented in several software packages, among which [IMOD](https://bio3d.colorado.edu/imod/) via the [mtffilter](https://bio3d.colorado.edu/imod/doc/man/mtffilter.html) command since version **4.12.36**.
 
 Here is an example of how to deconvolve a tomogram using `mtffilter`:
 
