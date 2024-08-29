@@ -10,7 +10,7 @@ It should open the ZaP window first:
 
 ![image](https://github.com/user-attachments/assets/1a8162bf-9538-4b69-a4cf-26f281177a53)
 
-3. Open the **Slicer** window either by clicking the menu** Image → Slicer** or by pressing the \ key:
+3. Open the **Slicer** window either by clicking the menu **Image → Slicer** or by pressing the \ key:
 
 **Tip:** Make sure to click the "high resolution" interpolation button (the checkerboard)!
 
@@ -21,6 +21,8 @@ We will be using these slider controls in particular:
 ![image](https://github.com/user-attachments/assets/6d97096c-5dfd-4d28-a6a1-1a15fd3eeead)
 
 4. Now change the **X rotation** slider (the first one) all the way to the left (-90 degrees):
+
+**Tip:** If your tomo is very noisy, you can increase the number of averaged slices via the **Img** button
 
 ![image](https://github.com/user-attachments/assets/44ac3ce9-26ea-4eb1-8a6e-abb50ae4cf90)
 
